@@ -1,43 +1,33 @@
-## Selected work
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=venuskareen"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=venuskareen&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=venuskareen&mode=dark&v=2026-11-11" width="100%" alt="Venus Kareen's pixel studio" />
+</picture></a>
 
-<div align="center">
-
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=venuskareen"><img src="https://www.gitskins.com/api/section/hero?username=venuskareen&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131250962%3Fv%3D4" alt="venuskareen hero visual" /></a>
-</p>
-
-<p><b>Freelance developer or consultant</b></p>
-
-</div>
-
-## The idea behind the work
-
-> Software Engineer | she/her | Nairobi 🇰🇪
-
-- 📍 Based in **Nairobi,Kenya**
-- 👥 **8** followers · **1** following
-
-*Small, useful work over vague claims.*
-
-## Case studies
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/VenusKareen/MediTrace-backend">MediTrace-backend</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 1 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/VenusKareen/MediTrace">MediTrace</a></b></td><td>A QR-CODE ANTIBIOTIC AUTHENTICATION SYSTEM<br/><sub>Kotlin · 1 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/VenusKareen/weather-app">weather-app</a></b></td><td>This repository showcases and includes a Java Android application that fetches live weather updates data from an API and renders it in the UI.<br/><sub>Java · 1 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/VenusKareen/claude-repo">claude-repo</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 0 stars</sub></td></tr>
-</table>
-
-## Creative toolkit
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) `Blade` ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-## Make something memorable
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=venuskareen&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131250962%3Fv%3D4" alt="venuskareen social visual" />
-</p>
+<sub>The window shows the weather in Nairobi,Kenya right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
 <a href="https://github.com/venuskareen">GitHub</a>
 
-<p align="center"><sub>Venus Kareen · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=venuskareen">GitSkins</a></sub></p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=venuskareen&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=venuskareen&mode=dark&v=2026-11-11" width="100%" alt="About Venus Kareen: Software Engineer | she/her | Nairobi" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=venuskareen&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=venuskareen&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=venuskareen&title=%3E+Projects&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=venuskareen&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+</picture>
+
+<a href="https://github.com/VenusKareen/MediTrace-backend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=0&r=MediTrace-backend&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=0&r=MediTrace-backend&mode=dark&v=2026-11-11" width="49%" alt="MediTrace-backend: " /></picture></a> <a href="https://github.com/VenusKareen/MediTrace"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=1&r=MediTrace&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=1&r=MediTrace&mode=dark&v=2026-11-11" width="49%" alt="MediTrace: A QR-CODE ANTIBIOTIC AUTHENTICATION SYSTEM" /></picture></a>
+<a href="https://github.com/VenusKareen/weather-app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=2&r=weather-app&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=2&r=weather-app&mode=dark&v=2026-11-11" width="49%" alt="weather-app: This repository showcases and includes a Java Android application that fetches live weather updates data from an API and renders it in the UI." /></picture></a> <a href="https://github.com/VenusKareen/VenusKareen"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=3&r=VenusKareen&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=venuskareen&i=3&r=VenusKareen&mode=dark&v=2026-11-11" width="49%" alt="VenusKareen: " /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=venuskareen&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=venuskareen&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=venuskareen">GitSkins</a></sub>
